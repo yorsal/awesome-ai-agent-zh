@@ -691,6 +691,7 @@
 | [Clearbit](https://clearbit.com/) | 线索补全与数据情报平台。 | 付费 |
 | [Seventh Sense](https://www.theseventhsense.com/) | 邮件发送时间优化。 | 付费 |
 | [Smartly.io](https://www.smartly.io/) | 自动化社交媒体广告的创建与投放。 | 付费 |
+| [Sofia](https://www.sofia-post.com/en) | 通过 WhatsApp 编辑由照片生成的社交文案，并预约发布时间。 | 免费增值 |
 | [Adzooma](https://www.adzooma.com/) | AI 驱动的 PPC 广告投放管理平台。 | 付费 |
 | [MarketMuse](https://www.marketmuse.com/) | 用 AI 做 SEO 内容优化。 | 付费 |
 | [Crimson Hexagon](https://www.crimsonhexagon.com/) | 社交媒体情感分析平台。 | 企业版 |
